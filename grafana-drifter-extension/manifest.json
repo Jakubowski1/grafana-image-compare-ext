@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Grafana Drifter",
+  "version": "1.0",
+  "description": "Shows which containers/images are behind across environments",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://grafana.plandek.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://grafana.plandek.com/d/bduaxucx8dptsa/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

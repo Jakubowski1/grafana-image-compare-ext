@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Grafana Drifter</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #ff6b35;
+            border-bottom: 2px solid #ff6b35;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 30px;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        .contact {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        a {
+            color: #ff6b35;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for Grafana Drifter</h1>
+    
+    <p class="last-updated">Last updated: 2025-09-26</p>
+
+    <h2>1. Data Collection</h2>
+    <p>Grafana Drifter does not collect, store, or transmit any personal or usage data from users. The extension runs locally in the user's browser and only acts on the active tab when the user triggers its functionality on Grafana dashboards.</p>
+
+    <h2>2. Permissions</h2>
+    <p>The extension requires minimal permissions to function:</p>
+    <ul>
+        <li><strong>"activeTab"</strong> - to access the current tab content when activated by the user</li>
+        <li><strong>"scripting"</strong> - to inject scripts into the active tab for version drift analysis functionality</li>
+        <li><strong>Host permissions for "https://grafana.plandek.com/*"</strong> - to access Grafana API endpoints for fetching dashboard and panel data</li>
+    </ul>
+    <p>No additional permissions are requested or used.</p>
+
+    <h2>3. Third Parties</h2>
+    <p>No user data is shared with third parties. The extension does not use analytics, advertising, or any remote scripts. All communication is limited to the specified Grafana instance for fetching dashboard data required for version comparison functionality.</p>
+
+    <h2>4. Remote Code</h2>
+    <p>All code is included within the extension package. No remote JavaScript or WebAssembly is loaded at runtime. The extension only makes API calls to the configured Grafana instance to retrieve dashboard and metrics data.</p>
+
+    <h2>5. Data Processing</h2>
+    <p>The extension processes container version information retrieved from Grafana panels to perform drift analysis. This data is processed locally in the browser and is never stored permanently or transmitted to external services.</p>
+
+    <h2>6. Changes</h2>
+    <p>If this extension's data practices change, this policy will be updated accordingly. Users will be notified of any significant changes through extension updates.</p>
+
+    <div class="contact">
+        <h2>Contact</h2>
+        <p>For questions regarding this privacy policy or the extension's functionality, contact: <a href="mailto:mjakubowski@plandek.com">mjakubowski@plandek.com</a></p>
+    </div>
+</body>
+</html>
